@@ -1,0 +1,17 @@
+<html>
+<head>
+    <title>EUROZA</title>
+</head>
+
+<body>
+
+    <h1>HOLA MUNDO</h1>
+    <h2>AMO EL KOSAKO</h2>
+
+    <p>
+        HOLA ESTA ES MI PRIMER PAGINA WEB <br>
+        Y ESTOY ESCRIBIENDO UN PARRAFO DE EJEMPLO.
+    </p>
+
+</body>
+</html>

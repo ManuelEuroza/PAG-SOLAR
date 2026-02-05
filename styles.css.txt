@@ -1,0 +1,4 @@
+body {
+  background-color: black;
+  color: white; /* opcional: para que el texto se vea bien sobre el fondo negro */
+}

@@ -1,0 +1,54 @@
+body {
+  background-color: black;
+  color: white; /* opcional: para que el texto se vea bien sobre el fondo negro */
+}
+
+
+
+.planeta {
+  color: white;
+  margin-top: 90px;
+  font-size: 25px;
+  word-spacing: 35px; /* aumenta el espacio entre palabras */
+
+
+
+  
+}
+
+
+.SISTEMASOLAR{
+ 
+ color: red; 
+ font-size: 50px;
+
+
+}
+
+
+.planeta:hover { 
+ color: #00ffcc; /* cambia a un tono brillante */
+ }
+
+
+
+.SOBSIS{
+  
+  font-size: 25px;
+  margin-top: 30px;
+  
+
+}
+
+
+
+.contenedor {
+  text-align: center; /* centra la imagen */
+}
+
+.IMGIF {
+  
+  margin-top: 40px;
+  width: 400px;  /* ancho fijo */
+  height: auto;  /* mantiene proporción */
+}
